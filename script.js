@@ -27,3 +27,19 @@ fetch(`https://viacep.com.br/ws/${cepinformado}/json/`)
 .catch(error => console.error("erro ao buscar o cep:", error));
 })
 
+function cadastrar() {
+    let nomeCompleto =document.getElementById("nomeCompleto").value;
+    localStorage.setItem("nomeCompleto",nomeCompleto);
+    let email =document.getElementById("email").value;
+    localStorage.setItem("email",email);
+    let logradouro =document.getElementById("logradouro").value;
+    localStorage.setItem("logradouro",logradouro);
+    let bairro =document.getElementById("bairro").value;
+    localStorage.setItem("bairro",bairro);
+    let cidade =document.getElementById("cidade").value;
+    localStorage.setItem("cidade",cidade);
+    let estado =document.getElementById("estado").value;
+    localStorage.setItem("estado",estado);
+    console.log(localStorage);
+}
+
